@@ -11,7 +11,7 @@
 - Operations Center: 1105 Benton St., Santa Clara, CA 95050
 - 24/7 Facility Dispatch: (650) 933-3823
 - Email: aloha@hygeiaservices.com
-- Main Website: https://hygeiaservices.com/ (Staging: https://janitorial.2.25.90.226.sslip.io/)
+- Main Website: https://hygeiaservices.com/ (Staging: https://hygeiaservices.com/)
 
 ## Core Capabilities & Services
 - Commercial Janitorial (Night Operations): Comprehensive 8:00 PM to 6:00 AM full facility cleaning, trash collection, desk sanitization, and restroom deep-cleaning.

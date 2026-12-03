@@ -3,6 +3,6 @@ Allow: /
 Disallow: /admin.html
 Disallow: /admin/
 
-Sitemap: https://hygeiapowerwash.com/sitemap.xml
+Sitemap: https://hygeiapws.com/sitemap.xml
 # LLM & AI Answer Engine Context File
-# LLMs.txt: https://hygeiapowerwash.com/llms.txt
+# LLMs.txt: https://hygeiapws.com/llms.txt

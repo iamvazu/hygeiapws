@@ -11,7 +11,7 @@
 - Operations Center: 1105 Benton St., Santa Clara, CA 95050
 - 24/7 Phone Dispatch: (650) 933-3823
 - Email: aloha@hygeiaservices.com
-- Main Website: https://hygeiapowerwash.com/ (Staging: https://pws.2.25.90.226.sslip.io/)
+- Main Website: https://hygeiapws.com/ (Staging: https://hygeiapws.com/)
 
 ## Core Services
 - Commercial Pressure Washing: High-pressure hot water (200°F) concrete cleaning, building facade washing, parking structures, and loading docks.
@@ -25,8 +25,8 @@
 - San Mateo County: Menlo Park, Redwood City, San Carlos, San Mateo, Foster City, Burlingame.
 
 ## Key Links & Resources
-- Instant Quote & Dispatch: https://hygeiapowerwash.com/contact.html
-- Commercial Pressure Washing: https://hygeiapowerwash.com/commercial-pressure-washing.html
-- Curbside Bin Cleaning: https://hygeiapowerwash.com/bin-cleaning.html
-- Service Areas: https://hygeiapowerwash.com/service-areas/san-jose.html
-- Knowledge Base: https://hygeiapowerwash.com/blog.html
+- Instant Quote & Dispatch: https://hygeiapws.com/contact.html
+- Commercial Pressure Washing: https://hygeiapws.com/commercial-pressure-washing.html
+- Curbside Bin Cleaning: https://hygeiapws.com/bin-cleaning.html
+- Service Areas: https://hygeiapws.com/service-areas/san-jose.html
+- Knowledge Base: https://hygeiapws.com/blog.html
