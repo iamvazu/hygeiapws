@@ -212,7 +212,7 @@
       background-color: #000000;
       color: #FFFFFF;
       font-family: var(--font-body);
-      overflow-x: hidden;
+      overflow-x: clip;
       scroll-behavior: smooth;
     }
 
@@ -1417,6 +1417,57 @@
       .calc-grid { grid-template-columns: 1fr; }
       .footer-grid { grid-template-columns: 1fr; }
       .telemetry-hud { grid-template-columns: repeat(2, 1fr); }
+    }
+
+    @media (max-width: 768px) {
+      .top-utility-strip {
+        height: auto;
+        min-height: 34px;
+        padding: 6px 12px;
+      }
+      .top-utility-inner {
+        gap: 8px;
+        flex-wrap: nowrap;
+      }
+      .top-status-badge {
+        display: none;
+      }
+      .top-utility-actions {
+        width: 100%;
+        justify-content: space-between;
+        gap: 10px;
+      }
+      .top-utility-actions a {
+        font-size: 11px !important;
+        white-space: nowrap;
+      }
+      .floating-navbar {
+        top: 42px;
+        width: calc(100% - 20px);
+        padding: 6px 10px;
+      }
+      .logo-pill-housing {
+        padding: 4px 10px;
+      }
+      .logo-pill-housing img {
+        height: 26px !important;
+        max-width: 125px;
+        object-fit: contain;
+      }
+      .nav-cta-btn {
+        padding: 8px 12px !important;
+        font-size: 12px !important;
+        white-space: nowrap !important;
+        border-radius: 999px !important;
+      }
+      .story-card {
+        width: calc(100% - 24px) !important;
+        padding: 20px 18px !important;
+        margin: 0 auto !important;
+      }
+      .telemetry-hud {
+        grid-template-columns: 1fr !important;
+      }
     }
   </style>
 </link></link></link></head>
